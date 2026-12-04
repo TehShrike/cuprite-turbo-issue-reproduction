@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Some Form</title>
+    <script src="/turbo.js"></script>
+  </head>
+  <body>
+    <form id="some-form" action="/save" method="post">
+      <% 1.upto(12) do |number| %>
+        <label for="some-field-<%= number %>">Some Field <%= number %></label>
+        <input type="text" id="some-field-<%= number %>" name="some_field_<%= number %>">
+        <br>
+      <% end %>
+    </form>
+
+    <p id="status"></p>
+
+    <script>
+      const form = document.getElementById("some-form")
+
+      form.addEventListener("change", () => form.requestSubmit())
+    </script>
+  </body>
+</html>
