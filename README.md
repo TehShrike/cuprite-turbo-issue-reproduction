@@ -1,6 +1,6 @@
 # Cuprite Turbo Focus Reproduction
 
-A Capybara test that reproduces Cuprite typing into the wrong field when Turbo restores focus during typing. The issue occurs with Cuprite 0.21 or later.
+A Capybara test that reproduces Cuprite typing into the wrong field when Turbo restores focus during typing. The issue began with Cuprite 0.21 and still occurs with 1.0.
 
 ## Cause
 
@@ -31,7 +31,7 @@ The test prints each field's value and exits with status 1 if any value is wrong
 
 ## Run Against Another Cuprite Version
 
-Cuprite defaults to 0.21. To run with 0.20.1, set `CUPRITE_VERSION` for both dependency resolution and the test:
+Cuprite defaults to 1.0. To run with 0.20.1, set `CUPRITE_VERSION` for both dependency resolution and the test:
 
 ```bash
 CUPRITE_VERSION=0.20.1 bundle update cuprite

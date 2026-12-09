@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "capybara"
-gem "cuprite", ENV.fetch("CUPRITE_VERSION", "0.21")
+gem "cuprite", ENV.fetch("CUPRITE_VERSION", "1.0")
 
 gem "sinatra"
 gem "rackup"
